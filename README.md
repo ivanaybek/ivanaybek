@@ -19,10 +19,3 @@ I'm a software developer & builder who started coding in 2019 with **C++** and e
 ### 🛠 Tech Stack
 
 [![My Skills](https://skillicons.dev/icons?i=js,react,nodejs,py,cpp,kotlin,flutter,firebase,supabase,html,css)](https://skillicons.dev)
-
----
-
-### 📊 GitHub Stats
-
-![Ivan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ivanaybek&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ivanaybek&layout=compact&theme=tokyonight&hide_border=true)
