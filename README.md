@@ -1,6 +1,6 @@
 ### Hey there, I'm Ivan 👋
 
-I'm a software developer & builder who started coding in 2019 with **C++** and expanded into **Web, Mobile, and Backend** development. I focus on building real-world products and startups rather than just consuming.
+I'm a software developer & builder who started coding in 2019 with **Python** and expanded into **Web, Mobile, and Backend** development. I focus on building real-world products and startups rather than just consuming.
 
 🌐 Website: [ivanaybek.com](https://ivanaybek.com) · 🎥 YouTube: [My Channel](https://youtube.com/@ivanaybek) · 📫 Email: **aybekivan@gmail.com**
 
