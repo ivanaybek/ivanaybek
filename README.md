@@ -1,21 +1,33 @@
-### Hey there, I'm Ivan 👋
+# Hi, I'm Ivan Aybek
 
-I'm a software developer & builder who started coding in 2019 with **Python** and expanded into **Web, Mobile, and Backend** development. I focus on building real-world products and startups rather than just consuming.
+**Full-stack & Android developer** based in Kuşadası, Türkiye. I started coding in Python in 2019. Today I build web and mobile products, from software for law firms to an offline document editor.
 
-🌐 Website: [ivanaybek.com](https://ivanaybek.com) · 🎥 YouTube: [My Channel](https://youtube.com/@ivanaybek) · 📫 Email: **aybekivan@gmail.com**
+[Portfolio](https://ivanaybek.com) · [LinkedIn](https://www.linkedin.com/in/ivanaybek/) · [Email](mailto:aybekivan@gmail.com) · [YouTube](https://youtube.com/@ivanaybek)
 
----
+## Selected work
 
-### 🚀 Startups & Featured Projects
+### [Ayaz Viewer](https://github.com/ivanaybek/PDF-Reader) · Kotlin & Jetpack Compose
 
-- **[BüroNot](https://buronot.com/)** — All-in-one workspace for law firms (clients, cases, tasks, calendar, documents & AI legal assistant) on Web & Android.
-- **[TürkMood Online](https://turkmood.online/)** — End-to-end e-commerce platform for custom jewelry (Web & Android).
-- **[turkmood.com.tr](https://turkmood.com.tr/)** — Corporate site showcasing TurkMood's software, e-commerce brands, and consulting services.
-- **[Ayaz Viewer](https://github.com/ivanaybek/PDF-Reader)** — Free, offline-first Android app for viewing, editing, and creating PDF & Excel files.
-- **[English Word Learner](https://github.com/ivanaybek/english-word-learner)** — Daily English vocabulary practice app with spaced repetition and mini quizzes.
+Read, edit and create PDF and Excel files offline on Android. To limit memory use on large PDFs, I render visible pages on demand and keep recently viewed pages in a size-limited cache.
 
----
+[Google Play](https://play.google.com/store/apps/details?id=com.turkmood.pdfreader) · [PDF rendering code](https://github.com/ivanaybek/PDF-Reader/blob/main/AyazViewer/app/src/main/java/com/ayaz/viewer/viewer/pdf/PdfController.kt) · [Test report](https://github.com/ivanaybek/PDF-Reader/blob/main/AyazViewer/TEST_RAPORU.md)
 
-### 🛠 Tech Stack
+### [BüroNot](https://buronot.com/) · Web & Android
 
-[![My Skills](https://skillicons.dev/icons?i=js,react,nodejs,py,cpp,kotlin,flutter,firebase,supabase,html,css)](https://skillicons.dev)
+I founded BüroNot to help law firms manage cases, clients and deadlines in one workspace. Lawyers can organize documents, plan tasks on a calendar and consult a legal AI assistant.
+
+### [TürkMood](https://turkmood.online/) · E-commerce
+
+I built a storefront for personalized jewelry. Shoppers can browse in Turkish, English, German or Russian and customize pieces with names, dates or photos.
+
+### [Günde 5 Kelime](https://github.com/ivanaybek/english-word-learner) · JavaScript & Capacitor
+
+An Android app for Turkish speakers learning English. Daily quizzes and spaced repetition help learners practice 900 words across levels A1 to C1.
+
+[Source code (v1.0.0)](https://github.com/ivanaybek/english-word-learner/tree/v1.0.0) · [Android release](https://github.com/ivanaybek/english-word-learner/releases/latest)
+
+## Tools I use
+
+- **Web & backend** — JavaScript, React, Node.js, Python, HTML, CSS
+- **Mobile** — Kotlin, Jetpack Compose, Capacitor, Flutter
+- **Data & automation** — Firebase, Supabase, GitHub Actions
